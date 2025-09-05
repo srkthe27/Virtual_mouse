@@ -1,0 +1,14 @@
+opencv-contrib-python
+caer
+matplotlib
+canaro
+scipy
+dotenv
+mediapipe
+pandas
+wmi # For brightness control
+pycaw # For volume control
+autopy # For moving the mouse
+torch  --index-url https://download.pytorch.org/whl/cu118
+torchvision --index-url https://download.pytorch.org/whl/cu118
+torchaudio --index-url https://download.pytorch.org/whl/cu118
